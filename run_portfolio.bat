@@ -1,0 +1,3 @@
+@echo off
+echo Launching Bhuvaneshwari's Portfolio Server...
+python start_server.py
